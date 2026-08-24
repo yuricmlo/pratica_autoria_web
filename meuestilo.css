@@ -14,3 +14,11 @@ margin-left: 15px;
  float: right;
  font-style: italic;
  background-color: lightgray;
+
+ header {
+    margin=10px;
+    background-color: purple;
+ }
+ h2 id= "combusken" {
+    color: light brown;
+ }
