@@ -1,8 +1,23 @@
-h1,h2 {
+header h1 {
  color:red;
+ background-color:yellow;
+ margin: 30px;
+ text-align: center;
+}
+header p {
+ background-color:rgba(235, 8, 38, 0.432);
+}
+section h2 {
+   color:red;
+   background-color:yellow;
+   text-align: center;
+   margin: 30px;
+}
+section {
+   background-color:rgba(235, 8, 38, 0.432);
 }
 body {
-background-color:powderblue;
+background-color:rgba(230, 176, 194, 0.541);
 }
 img {
 width:200px;height:300px;
@@ -14,11 +29,4 @@ margin-left: 15px;
  float: right;
  font-style: italic;
  background-color: lightgray;
-
- header {
-    margin=10px;
-    background-color: purple;
- }
- h2 id= "combusken" {
-    color: light brown;
- }
+}
